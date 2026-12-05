@@ -5,12 +5,13 @@ import FamilyControls
 struct ContentView: View {
     @ObservedObject private var center = AuthorizationCenter.shared
     @State private var errorMessage: String?
+    /// 模擬器通常拿不到螢幕使用時間授權，提供略過按鈕方便看設定畫面。
+    @State private var skipForPreview = false
 
     var body: some View {
-        switch center.authorizationStatus {
-        case .approved:
+        if center.authorizationStatus == .approved || skipForPreview {
             SettingsView()
-        default:
+        } else {
             onboarding
         }
     }
@@ -35,6 +36,10 @@ struct ContentView: View {
                     .foregroundStyle(.red)
                     .multilineTextAlignment(.center)
             }
+            #if targetEnvironment(simulator)
+            Button("略過授權（模擬器預覽用）") { skipForPreview = true }
+                .font(.footnote)
+            #endif
         }
         .padding(32)
     }
