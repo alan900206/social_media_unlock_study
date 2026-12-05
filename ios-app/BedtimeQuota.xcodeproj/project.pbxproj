@@ -1,0 +1,652 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03FCA8DCDB11CF9F7F10112F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6AAC8638B6CF8B49FF9855 /* ContentView.swift */; };
+		0516206DF4E2DCA6200A9D90 /* BedtimeShield.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 996DAFEF1A8850647F476303 /* BedtimeShield.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		1110C0B90ED6A7C05AEF75D4 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DADF1E274348B130C43F3FBC /* SettingsView.swift */; };
+		4C071B6CCF51775C73AA0E3C /* ScheduleManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A3DF573BA89B9F18C069334 /* ScheduleManager.swift */; };
+		4EEE1973C0F40B61FD0822E1 /* ShieldConfigurationExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4E1C11D834752DEFFC3478C /* ShieldConfigurationExtension.swift */; };
+		66AAC74E2762DCAF58F0A88C /* BedtimeMonitor.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 32C9D50CD3A6740FC95DDFEB /* BedtimeMonitor.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		9E265F9FE287F9C7FEBDFFE8 /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E14E394AAF796EB6CB2DE9BA /* SharedStore.swift */; };
+		B7F32DA4B044016C6F558065 /* BedtimeMonitorExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = A199BA9FE93960E475E91307 /* BedtimeMonitorExtension.swift */; };
+		CE251580DEE65647948775E6 /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E14E394AAF796EB6CB2DE9BA /* SharedStore.swift */; };
+		F7225041D01AEF6EE21FFC43 /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E14E394AAF796EB6CB2DE9BA /* SharedStore.swift */; };
+		FBC2F2D4AFBE71C2017B6116 /* BedtimeQuotaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26EA5C7558C9F5829FF7C5B7 /* BedtimeQuotaApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		06047C5394D1ACAA9AA5A68B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1BA257FCD52FA457526EBB9F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DD9EC9B7AE0A4CFB1ECAAEBD;
+			remoteInfo = BedtimeMonitor;
+		};
+		D3A8324A09A59C93F20ABF87 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1BA257FCD52FA457526EBB9F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 367AD7969DB775D2BC27700C;
+			remoteInfo = BedtimeShield;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7A38E29109E567D6ABF2072C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				66AAC74E2762DCAF58F0A88C /* BedtimeMonitor.appex in Embed Foundation Extensions */,
+				0516206DF4E2DCA6200A9D90 /* BedtimeShield.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		26EA5C7558C9F5829FF7C5B7 /* BedtimeQuotaApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BedtimeQuotaApp.swift; sourceTree = "<group>"; };
+		32C9D50CD3A6740FC95DDFEB /* BedtimeMonitor.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BedtimeMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4A3DF573BA89B9F18C069334 /* ScheduleManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ScheduleManager.swift; sourceTree = "<group>"; };
+		5D1DE3DD8328BD8C24B104AF /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		6149A3D4F95EFD1DF95A27D5 /* BedtimeQuota.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BedtimeQuota.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6988EED1D3D756E52C7EB6D1 /* BedtimeShield.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = BedtimeShield.entitlements; sourceTree = "<group>"; };
+		7E576E24AAE5FD0B88103406 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		996DAFEF1A8850647F476303 /* BedtimeShield.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BedtimeShield.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A199BA9FE93960E475E91307 /* BedtimeMonitorExtension.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BedtimeMonitorExtension.swift; sourceTree = "<group>"; };
+		A75A1696C7D5FDC27CB71BB7 /* BedtimeQuota.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = BedtimeQuota.entitlements; sourceTree = "<group>"; };
+		B4E1C11D834752DEFFC3478C /* ShieldConfigurationExtension.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShieldConfigurationExtension.swift; sourceTree = "<group>"; };
+		DADF1E274348B130C43F3FBC /* SettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		DE6AAC8638B6CF8B49FF9855 /* ContentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E14E394AAF796EB6CB2DE9BA /* SharedStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SharedStore.swift; sourceTree = "<group>"; };
+		E7F05340B36D76598BFE8EA8 /* BedtimeMonitor.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = BedtimeMonitor.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		59B3D51D9279C28C12BA9C09 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6B22ABA0C553BD4011098E12 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAFF9461212DEFB9E10A4525 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		230567343003BB9F965D82E6 /* BedtimeMonitor */ = {
+			isa = PBXGroup;
+			children = (
+				A199BA9FE93960E475E91307 /* BedtimeMonitorExtension.swift */,
+				7E576E24AAE5FD0B88103406 /* Info.plist */,
+				E7F05340B36D76598BFE8EA8 /* BedtimeMonitor.entitlements */,
+			);
+			name = BedtimeMonitor;
+			path = BedtimeMonitor;
+			sourceTree = "<group>";
+		};
+		272A6E91BF8E96917E25C0DD /* BedtimeShield */ = {
+			isa = PBXGroup;
+			children = (
+				B4E1C11D834752DEFFC3478C /* ShieldConfigurationExtension.swift */,
+				5D1DE3DD8328BD8C24B104AF /* Info.plist */,
+				6988EED1D3D756E52C7EB6D1 /* BedtimeShield.entitlements */,
+			);
+			name = BedtimeShield;
+			path = BedtimeShield;
+			sourceTree = "<group>";
+		};
+		699F4FB0F5C4980F75961EBD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6149A3D4F95EFD1DF95A27D5 /* BedtimeQuota.app */,
+				32C9D50CD3A6740FC95DDFEB /* BedtimeMonitor.appex */,
+				996DAFEF1A8850647F476303 /* BedtimeShield.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		885C37A5790594B76AD0FEBB /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		9D361DC67C556C8DA99996F4 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				E14E394AAF796EB6CB2DE9BA /* SharedStore.swift */,
+			);
+			name = Shared;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		C99C363582843C87632AACE2 = {
+			isa = PBXGroup;
+			children = (
+				699F4FB0F5C4980F75961EBD /* Products */,
+				885C37A5790594B76AD0FEBB /* Frameworks */,
+				9D361DC67C556C8DA99996F4 /* Shared */,
+				F35A296B22539280441C85A4 /* BedtimeQuota */,
+				230567343003BB9F965D82E6 /* BedtimeMonitor */,
+				272A6E91BF8E96917E25C0DD /* BedtimeShield */,
+			);
+			sourceTree = "<group>";
+		};
+		F35A296B22539280441C85A4 /* BedtimeQuota */ = {
+			isa = PBXGroup;
+			children = (
+				26EA5C7558C9F5829FF7C5B7 /* BedtimeQuotaApp.swift */,
+				DE6AAC8638B6CF8B49FF9855 /* ContentView.swift */,
+				DADF1E274348B130C43F3FBC /* SettingsView.swift */,
+				4A3DF573BA89B9F18C069334 /* ScheduleManager.swift */,
+				A75A1696C7D5FDC27CB71BB7 /* BedtimeQuota.entitlements */,
+			);
+			name = BedtimeQuota;
+			path = BedtimeQuota;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2D4F2831778EE843582F9801 /* BedtimeQuota */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CE1F23E1795FF10816AF924F /* Build configuration list for PBXNativeTarget "BedtimeQuota" */;
+			buildPhases = (
+				E6177CBFD80E4A2455CE5A3E /* Sources */,
+				FAFF9461212DEFB9E10A4525 /* Frameworks */,
+				769403BCCECDE4083AD102A2 /* Resources */,
+				7A38E29109E567D6ABF2072C /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4C5782C794B1F1701E7B2EE1 /* PBXTargetDependency */,
+				81A9D9D15FFF7B17A933208E /* PBXTargetDependency */,
+			);
+			name = BedtimeQuota;
+			productName = BedtimeQuota;
+			productReference = 6149A3D4F95EFD1DF95A27D5 /* BedtimeQuota.app */;
+			productType = "com.apple.product-type.application";
+		};
+		367AD7969DB775D2BC27700C /* BedtimeShield */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5B9524A2ED206BA112432093 /* Build configuration list for PBXNativeTarget "BedtimeShield" */;
+			buildPhases = (
+				7A996BA469891A69319A02FD /* Sources */,
+				6B22ABA0C553BD4011098E12 /* Frameworks */,
+				E606EAEA1CE427FB37A6D974 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BedtimeShield;
+			productName = BedtimeShield;
+			productReference = 996DAFEF1A8850647F476303 /* BedtimeShield.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		DD9EC9B7AE0A4CFB1ECAAEBD /* BedtimeMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 827FF163D8C08EBD15D52808 /* Build configuration list for PBXNativeTarget "BedtimeMonitor" */;
+			buildPhases = (
+				71616D1908131DB5FCC96D3C /* Sources */,
+				59B3D51D9279C28C12BA9C09 /* Frameworks */,
+				DA0C84ED94DD9ED3E6A5D1C4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BedtimeMonitor;
+			productName = BedtimeMonitor;
+			productReference = 32C9D50CD3A6740FC95DDFEB /* BedtimeMonitor.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1BA257FCD52FA457526EBB9F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					2D4F2831778EE843582F9801 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					367AD7969DB775D2BC27700C = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					DD9EC9B7AE0A4CFB1ECAAEBD = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 3E21D3DF92D19A9A7A1A4A4D /* Build configuration list for PBXProject "BedtimeQuota" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = "zh-Hant";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hant",
+			);
+			mainGroup = C99C363582843C87632AACE2;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 699F4FB0F5C4980F75961EBD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2D4F2831778EE843582F9801 /* BedtimeQuota */,
+				DD9EC9B7AE0A4CFB1ECAAEBD /* BedtimeMonitor */,
+				367AD7969DB775D2BC27700C /* BedtimeShield */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		769403BCCECDE4083AD102A2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DA0C84ED94DD9ED3E6A5D1C4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E606EAEA1CE427FB37A6D974 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		71616D1908131DB5FCC96D3C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B7F32DA4B044016C6F558065 /* BedtimeMonitorExtension.swift in Sources */,
+				9E265F9FE287F9C7FEBDFFE8 /* SharedStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7A996BA469891A69319A02FD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4EEE1973C0F40B61FD0822E1 /* ShieldConfigurationExtension.swift in Sources */,
+				F7225041D01AEF6EE21FFC43 /* SharedStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6177CBFD80E4A2455CE5A3E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FBC2F2D4AFBE71C2017B6116 /* BedtimeQuotaApp.swift in Sources */,
+				03FCA8DCDB11CF9F7F10112F /* ContentView.swift in Sources */,
+				1110C0B90ED6A7C05AEF75D4 /* SettingsView.swift in Sources */,
+				4C071B6CCF51775C73AA0E3C /* ScheduleManager.swift in Sources */,
+				CE251580DEE65647948775E6 /* SharedStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4C5782C794B1F1701E7B2EE1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = BedtimeMonitor;
+			target = DD9EC9B7AE0A4CFB1ECAAEBD /* BedtimeMonitor */;
+			targetProxy = 06047C5394D1ACAA9AA5A68B /* PBXContainerItemProxy */;
+		};
+		81A9D9D15FFF7B17A933208E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = BedtimeShield;
+			target = 367AD7969DB775D2BC27700C /* BedtimeShield */;
+			targetProxy = D3A8324A09A59C93F20ABF87 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3ECE471F0287613C3B6E891B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = BedtimeQuota/BedtimeQuota.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "睡前額度";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.alan900206.BedtimeQuota;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		48631E5713F19C5F4B7F7718 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = BedtimeMonitor/BedtimeMonitor.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BedtimeMonitor/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BedtimeMonitor;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.alan900206.BedtimeQuota.BedtimeMonitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		4B0FB031DCA8138056E04B71 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		936A95620E719F0C94471A0C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = BedtimeShield/BedtimeShield.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BedtimeShield/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BedtimeShield;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.alan900206.BedtimeQuota.BedtimeShield;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		96DCE88A0E18ED965444AFE7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = BedtimeShield/BedtimeShield.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BedtimeShield/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BedtimeShield;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.alan900206.BedtimeQuota.BedtimeShield;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		99317F9A41B84717B1321EA5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = BedtimeMonitor/BedtimeMonitor.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BedtimeMonitor/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BedtimeMonitor;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.alan900206.BedtimeQuota.BedtimeMonitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C247B699215067C0D7653D9D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D97724CB91B8A975112CF5CE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = BedtimeQuota/BedtimeQuota.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "睡前額度";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.alan900206.BedtimeQuota;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3E21D3DF92D19A9A7A1A4A4D /* Build configuration list for PBXProject "BedtimeQuota" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4B0FB031DCA8138056E04B71 /* Debug */,
+				C247B699215067C0D7653D9D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5B9524A2ED206BA112432093 /* Build configuration list for PBXNativeTarget "BedtimeShield" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96DCE88A0E18ED965444AFE7 /* Release */,
+				936A95620E719F0C94471A0C /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		827FF163D8C08EBD15D52808 /* Build configuration list for PBXNativeTarget "BedtimeMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99317F9A41B84717B1321EA5 /* Release */,
+				48631E5713F19C5F4B7F7718 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CE1F23E1795FF10816AF924F /* Build configuration list for PBXNativeTarget "BedtimeQuota" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3ECE471F0287613C3B6E891B /* Release */,
+				D97724CB91B8A975112CF5CE /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1BA257FCD52FA457526EBB9F /* Project object */;
+}
